@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">Thean Shield</string>
+    <string name="app_subtitle_kh">ប្រព័ន្ធស្កេន និងត្រួតពិនិត្យសុវត្ថិភាព Android</string>
+
+    <!-- Navigation -->
+    <string name="nav_scanner">ស្កេន</string>
+    <string name="nav_apps">កម្មវិធី</string>
+    <string name="nav_system">ប្រវត្តិ</string>
+
+    <!-- Scanner Dashboard -->
+    <string name="hero_badge_protected">ប្រព័ន្ធត្រូវបានការពារ</string>
+    <string name="hero_badge_attention">ត្រូវការការត្រួតពិនិត្យ</string>
+    <string name="hero_badge_scanning">កំពុងស្កេនប្រព័ន្ធ...</string>
+    <string name="hero_title_ready">Thean Shield Security</string>
+    <string name="hero_desc_ready">ត្រួតពិនិត្យសុវត្ថិភាពកម្មវិធី USB Debugging និងឯកសារ APK</string>
+
+    <string name="device_status_label_prefix">ស្ថានភាពឧបករណ៍:</string>
+    <string name="usb_debug_on">USB Debugging: កំពុងបើក (Enabled)</string>
+    <string name="usb_debug_off">USB Debugging: បានបិទ (Secured)</string>
+    <string name="device_lock_on">ចាក់សោអេក្រង់: សុវត្ថិភាព</string>
+    <string name="device_lock_off">ចាក់សោអេក្រង់: មិនទាន់មាន</string>
+    <string name="action_refresh_status">ពិនិត្យស្ថានភាពឧបករណ៍ឡើងវិញ</string>
+    <string name="action_open_dev_settings">បិទ USB Debugging</string>
+
+    <!-- Primary Controls (from user tool) -->
+    <string name="btn_scan_malware">ស្វែងរកមេរោគ (Scan)</string>
+    <string name="btn_scanning_progress">កំពុងស្កេន (%1$d%%)...</string>
+    <string name="btn_clean_malware">លុបមេរោគចេញ (Clean)</string>
+
+    <!-- Console Log -->
+    <string name="console_log_title">លទ្ធផលដំណើរការប្រព័ន្ធ (Console Log):</string>
+    <string name="action_copy_log">ចម្លង Log</string>
+    <string name="action_clear_log">សម្អាត Log</string>
+    <string name="msg_log_copied">បានចម្លងលទ្ធផល Console Log រួចរាល់</string>
+
+    <!-- App Inspector -->
+    <string name="apps_screen_title">ត្រួតពិនិត្យកម្មវិធី (App Inspector)</string>
+    <string name="search_apps_placeholder">ស្វែងរកឈ្មោះកម្មវិធី ឬ Package...</string>
+    <string name="btn_inspect_apk">ស្កេនឯកសារ APK</string>
+    <string name="filter_all">ទាំងអស់</string>
+    <string name="filter_flagged">ហានិភ័យ</string>
+    <string name="filter_sideloaded">ក្រៅ Store</string>
+    <string name="filter_verified">សុវត្ថិភាព</string>
+    <string name="empty_apps_hint">សូមចុច "ស្វែងរកមេរោគ (Scan)" ដើម្បីវិភាគកម្មវិធីលើឧបករណ៍</string>
+    <string name="empty_filtered_hint">គ្មានកម្មវិធីត្រូវនឹងលក្ខខណ្ឌស្វែងរកទេ</string>
+
+    <!-- Risk Labels -->
+    <string name="risk_high">ហានិភ័យខ្ពស់ (High Risk)</string>
+    <string name="risk_caution">គួរប្រុងប្រយ័ត្ន (Caution)</string>
+    <string name="risk_safe">សុវត្ថិភាព (Safe)</string>
+
+    <!-- App Detail / Clean Sheet -->
+    <string name="btn_open_app_info">បើក App Info (Uninstall / Manage)</string>
+    <string name="btn_close">បិទ</string>
+    <string name="clean_sheet_title">លុបមេរោគ និងសម្អាតប្រព័ន្ធ (Clean)</string>
+    <string name="clean_sheet_all_clear">មិនរកឃើញកម្មវិធីមានហានិភ័យខ្ពស់ទេ! ប្រព័ន្ធរបស់អ្នកមានសុវត្ថិភាព។</string>
+    <string name="btn_verify_clean">ផ្ទៀងផ្ទាត់ភាពស្អាត (Verify Clean)</string>
+
+    <!-- APK Inspector -->
+    <string name="apk_sheet_title">លទ្ធផលស្កេនឯកសារ APK</string>
+
+    <!-- History & About -->
+    <string name="system_audit_title">ព័ត៌មានផ្នែករឹង និងប្រព័ន្ធ (Device Audit)</string>
+    <string name="scan_history_title">ប្រវត្តិនៃការស្កេន (Scan History)</string>
+    <string name="btn_clear_history">សម្អាតប្រវត្តិ</string>
+    <string name="empty_history_hint">មិនទាន់មានប្រវត្តិស្កេននៅឡើយទេ</string>
+    <string name="creator_footer_title">អភិវឌ្ឍដោយ THEAN17T</string>
+    <string name="social_copied_msg">បានចម្លង %1$s: %2$s</string>
+
+    <!-- Quarantine Vault -->
+    <string name="nav_quarantine">ដាច់ដោយឡែក</string>
+    <string name="quarantine_screen_title">តំបន់ដាច់ដោយឡែក (Quarantine Vault)</string>
+    <string name="quarantine_vault_badge">ថតផ្ទុកឯកជនដាច់ដោយឡែក • កម្មវិធីផ្សេងមិនអាចចូលប្រើបាន</string>
+    <string name="quarantine_empty_title">គ្មានឯកសារក្នុងតំបន់ដាច់ដោយឡែកទេ</string>
+    <string name="quarantine_empty_desc">ឯកសារ ឬកម្មវិធីដែលមានហានិភ័យ នឹងត្រូវបានរក្សាទុកដោយសុវត្ថិភាព និងមិនអាចដំណើរការបាននៅទីនេះ។</string>
+    <string name="btn_scan_file_or_apk">ស្កេនឯកសារ / APK</string>
+    <string name="btn_move_to_quarantine">ដាក់ក្នុងតំបន់ដាច់ដោយឡែក (Quarantine)</string>
+    <string name="btn_quarantine_and_uninstall">ដាក់ដាច់ដោយឡែក និងលុបកម្មវិធី</string>
+    <string name="btn_restore_item">ស្តារឡើងវិញ</string>
+    <string name="btn_delete_forever">លុបជាអចិន្ត្រៃយ៍</string>
+    <string name="quarantine_delete_confirm_title">លុបចេញពីតំបន់ដាច់ដោយឡែក?</string>
+    <string name="quarantine_delete_confirm_msg">តើអ្នកប្រាកដជាចង់លុប "%1$s" ជាអចិន្ត្រៃយ៍មែនទេ? សកម្មភាពនេះមិនអាចត្រឡប់វិញបានទេ។</string>
+    <string name="msg_quarantine_moved">បានបញ្ជូនទៅតំបន់ដាច់ដោយឡែកដោយសុវត្ថិភាព</string>
+    <string name="msg_quarantine_restored">បានស្តារឯកសារចេញពីតំបន់ដាច់ដោយឡែករួចរាល់</string>
+    <string name="msg_quarantine_deleted">បានលុបឯកសារចេញពីតំបន់ដាច់ដោយឡែកជាអចិន្ត្រៃយ៍</string>
+</resources>

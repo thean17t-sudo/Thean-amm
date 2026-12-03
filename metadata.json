@@ -1,0 +1,6 @@
+{
+  "name": "Thean Shield",
+  "description": "On-device Android security scanner, USB debugging detector, app permission auditor, APK inspector, and live diagnostic console in Khmer and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
